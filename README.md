@@ -2,6 +2,8 @@
 
 [English](README.en.md) | 中文
 
+![Build Your Own Skill Optimizer cover](assets/cover.png)
+
 从零构建一个可以优化 `skill.md` 的微型反馈闭环。
 
 你会亲手搭出这条主线：

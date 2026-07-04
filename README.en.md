@@ -2,6 +2,8 @@
 
 English | [Chinese](README.md)
 
+![Build Your Own Skill Optimizer cover](assets/cover.png)
+
 Build a tiny feedback loop that can optimize a `skill.md` file from scratch.
 
 You will assemble this pipeline by hand:
